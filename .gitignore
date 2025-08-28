@@ -7,9 +7,10 @@
 *.o
 *.obj
 
-# Precompiled Headers
+# Precompiled Headers / IntelliSense caches
 *.gch
 *.pch
+*.ipch
 
 # Compiled Dynamic libraries
 *.so
@@ -26,7 +27,61 @@
 *.a
 *.lib
 
+# Linker/Debug artifacts
+*.exp
+*.ilk
+*.idb
+*.iobj
+*.ipdb
+*.pdb
+*.tlog
+*.dmp
+
 # Executables
 *.exe
 *.out
 *.app
+*.msi
+*.msix
+*.msixbundle
+
+# Build folders
+/build/
+out/
+out/**            # covers out/build/x64-Debug/...
+/cmake-build-*/
+x64*/
+x86*/
+Debug*/
+Release*/
+
+# CMake byproducts
+CMakeFiles/
+CMakeCache.txt
+Testing/
+*.ninja
+*.ninja.*
+compile_commands.json
+
+# JUCE generated cache
+/JuceLibraryCode/
+*.jucer              # ignore if you are NOT using Projucer
+# (If you *are* using Projucer, DO commit the .jucer and keep JuceLibraryCode ignored.)
+
+# OS crap
+.DS_Store
+Thumbs.db
+
+# IDE specific
+.vs/
+.vscode/
+.idea/
+*.VC.db
+*.VC.opendb
+
+# Logs
+*.log
+
+# User config
+*.user
+*.userprefs
