@@ -6,16 +6,14 @@
 
 
 PitchBind is a simple app that lets you **map musical notes** (from your microphone or MIDI input) **to keyboard keys**.  
-Play a note → a key press is triggered. Perfect for games, creative control, or just experimenting.
-
-
+Play a note → a key press is triggered. Perfect for games, creative control, or just experimenting. 
 
 
 ---
 
 **Download / Build the app**
-   - On Windows, run the installer or compiled `.exe` from the `build/Release` folder.
-   - (If you’re a developer: build instructions are below — most users can skip this.)
+   - Install executable from [pitchbind.com](https://www.pitchbind.com).
+   - Or run the compiled `.exe` from the `build/Release` folder.
 
 
 ---
@@ -36,7 +34,7 @@ Example:
 ### Step 2 — Apply Bindings
 - Click **“Apply Bindings”**.  
 - Your note → key mapping is now active.  
-- Play/sing the note or press it on MIDI — the key fires.
+- Play/sing the note or press it on MIDI, the key fires.
 
 ### Step 3 — Configure Input
 - Click **“Settings”** (top bar).  
